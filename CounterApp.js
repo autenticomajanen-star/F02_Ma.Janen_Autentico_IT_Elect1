@@ -20,7 +20,7 @@ const styles = StyleSheet.create({
     marginBottom: 40, // space between CounterApp and ColorChangerApp
   },
   title: {
-    fontSize: 24,
+    fontSize: 25,
     fontWeight: "bold",
     marginBottom: 10,
   },
