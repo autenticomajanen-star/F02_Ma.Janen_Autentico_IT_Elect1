@@ -7,7 +7,7 @@ export default function ColorChangerApp({ setBgColor }) {
       <Text style={styles.title}>Color Changer App</Text>
       <Button title="WHITE" onPress={() => setBgColor("white")} />
       <Button title="LIGHT BLUE" onPress={() => setBgColor("lightblue")} />
-      <Button title="LIGHT GREEN" onPress={() => setBgColor("lightgreen")} />
+      <Button title="PINK" onPress={() => setBgColor("pink")} />
     </View>
   );
 }
