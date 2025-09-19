@@ -6,7 +6,7 @@ export default function CounterApp({ bgColor }) {
 
   return (
     <View style={styles.container}>
-      <Text style={[styles.title, { color: 'black' }]}>Counter App</Text>
+      <Text style={[styles.title, { color: 'black' }]}>Counter Application</Text>
       <Text style={[styles.count, { color: 'black' }]}>{count}</Text>
 
       <View style={styles.buttonRow}>
