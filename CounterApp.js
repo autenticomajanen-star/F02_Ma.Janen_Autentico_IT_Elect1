@@ -1,46 +1,31 @@
-import React, { useState } from 'react';
-import { View, Text, Button, StyleSheet } from 'react-native';
+import React, { useState } from "react";
+import { View, Text, Button, StyleSheet } from "react-native";
 
-export default function CounterApp({ bgColor }) {
+export default function CounterApp() {
   const [count, setCount] = useState(0);
 
   return (
     <View style={styles.container}>
-      <Text style={[styles.title, { color: 'black' }]}>Counter Application</Text>
-      <Text style={[styles.count, { color: 'black' }]}>{count}</Text>
-
-      <View style={styles.buttonRow}>
-        <View style={styles.buttonWrapper}>
-          <Button title="Decrement" onPress={() => setCount(count - 1)} />
-        </View>
-        <View style={{ width: 10 }} />
-        <View style={styles.buttonWrapper}>
-          <Button title="Increment" onPress={() => setCount(count + 1)} />
-        </View>
-      </View>
+      <Text style={styles.title}>Counter App</Text>
+      <Text style={styles.counter}>{count}</Text>
+      <Button title="INCREMENT" onPress={() => setCount(count + 1)} />
+      <Button title="DECREMENT" onPress={() => setCount(count - 1)} />
     </View>
   );
 }
 
 const styles = StyleSheet.create({
   container: {
-    alignItems: 'center',
-    marginBottom: 20,
+    alignItems: "center",
+    marginBottom: 40, // space between CounterApp and ColorChangerApp
   },
   title: {
-    fontSize: 30,
+    fontSize: 25,
+    fontWeight: "bold",
     marginBottom: 10,
   },
-  count: {
-    fontSize: 100,
-    marginBottom: 40,
-  },
-  buttonRow: {
-    flexDirection: 'row',
-  },
-  buttonWrapper: {
-    borderRadius: 10,
-    overflow: 'hidden',
+  counter: {
+    fontSize: 30,
+    marginVertical: 10,
   },
 });
-

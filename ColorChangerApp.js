@@ -1,31 +1,24 @@
-import React from 'react';
-import { View, Button, StyleSheet } from 'react-native';
+import React from "react";
+import { View, Button, StyleSheet, Text } from "react-native";
 
 export default function ColorChangerApp({ setBgColor }) {
   return (
-    <View style={styles.buttonRow}>
-      <View style={styles.buttonWrapper}>
-        <Button title="White Mode" onPress={() => setBgColor('White')} />
-      </View>
-      <View style={styles.buttonWrapper}>
-        <Button title="Light Green" onPress={() => setBgColor('#90EE90')} />
-      </View>
-      <View style={styles.buttonWrapper}>
-        <Button title="Light Blue" onPress={() => setBgColor('#ADD8E6')} />
-      </View>
+    <View style={styles.container}>
+      <Text style={styles.title}>Color Changer App</Text>
+      <Button title="WHITE" onPress={() => setBgColor("white")} />
+      <Button title="LIGHT BLUE" onPress={() => setBgColor("lightblue")} />
+      <Button title="PINK" onPress={() => setBgColor("pink")} />
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  buttonRow: {
-    flexDirection: 'row',
-    justifyContent: 'center',
-    marginTop: 20,
+  container: {
+    alignItems: "center",
   },
-  buttonWrapper: {
-    marginHorizontal: 5,
-    borderRadius: 8,
-    overflow: 'hidden',
+  title: {
+    fontSize: 25,
+    fontWeight: "bold",
+    marginBottom: 20,
   },
 });

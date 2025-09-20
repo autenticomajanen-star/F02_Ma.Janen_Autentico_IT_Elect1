@@ -1,15 +1,14 @@
-
-import React, { useState } from 'react';
-import { View, StyleSheet } from 'react-native';
-import CounterApp from './CounterApp';
-import ColorChangerApp from './ColorChangerApp';
+import React, { useState } from "react";
+import { View, StyleSheet } from "react-native";
+import CounterApp from "./CounterApp"; // adjust path if needed
+import ColorChangerApp from "./ColorChangerApp"; // adjust path if needed
 
 export default function App() {
-  const [bgColor, setBgColor] = useState('#1c1c1c');
+  const [bgColor, setBgColor] = useState("white");
 
   return (
     <View style={[styles.container, { backgroundColor: bgColor }]}>
-      <CounterApp bgColor={bgColor} />
+      <CounterApp />
       <ColorChangerApp setBgColor={setBgColor} />
     </View>
   );
@@ -18,24 +17,7 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    justifyContent: 'center',
-    alignItems: 'center',
+    alignItems: "center",
+    justifyContent: "center",
   },
 });
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
